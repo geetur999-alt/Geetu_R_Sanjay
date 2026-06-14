@@ -1,0 +1,30 @@
+﻿1. The deliverable includes a Home Page implemented as index.html.
+2. The deliverable includes a Games Catalog Page implemented as games.html.
+3. The deliverable includes a Game Details Page implemented as game-details.html.
+4. The deliverable includes a Contact Page implemented as contact.html.
+5. The Home Page displays a navigation bar.
+6. The Home Page displays a hero banner section.
+7. The Home Page displays a Featured Games section.
+8. The Home Page displays a Trending Games section.
+9. The Home Page displays a Categories section.
+10. The Newsletter section contains an email input field.
+11. The Newsletter section contains a subscribe button.
+12. The Games Catalog Page displays game records loaded from games.json.
+13. The Games Catalog Page includes a search input.
+14. Entering text into the search input filters games using the dataset's name field.
+15. The Games Catalog Page includes genre filter controls.
+16. Selecting a genre filter updates the displayed game cards.
+17. Each game card displays the game name from the dataset.
+18. Each game card displays the game genre from the dataset.
+19. Each game card includes a favorite control.
+20. The Games Catalog Page includes a Load More button.
+21. Activating the Load More button reveals additional game cards without reloading the page.
+22. The Game Details Page displays the game name from the dataset.
+23. The Game Details Page displays the game genre from the dataset.
+24. The Game Details Page displays the game description from the dataset.
+25. The Related Games section displays no more than four games.
+26. The Related Games section displays games that share the same genre as the current game.
+27. Favorite selections are stored using browser Local Storage.
+28. Favorite selections remain available after a browser page refresh.
+29. The Contact Page contains Name, Email, Subject, and Message input fields.
+30. The website functions correctly on desktop screens at widths of 1200px and above.

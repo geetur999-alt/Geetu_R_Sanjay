@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Sky Sprint",
+    "genre": "Racing",
+    "description": "Race through floating islands in a high speed aerial challenge.",
+    "featured": true,
+    "trending": true
+  },
+  {
+    "id": 2,
+    "name": "Puzzle Forge",
+    "genre": "Puzzle",
+    "description": "Solve logic based challenges to unlock ancient mechanisms.",
+    "featured": true,
+    "trending": false
+  },
+  {
+    "id": 3,
+    "name": "Shadow Strike",
+    "genre": "Action",
+    "description": "Battle waves of enemies using quick reflexes and special abilities.",
+    "featured": true,
+    "trending": true
+  },
+  {
+    "id": 4,
+    "name": "Kingdom Tactics",
+    "genre": "Strategy",
+    "description": "Build armies and conquer rival territories through strategic planning.",
+    "featured": false,
+    "trending": true
+  },
+  {
+    "id": 5,
+    "name": "Turbo Drift",
+    "genre": "Racing",
+    "description": "Master sharp turns and compete in futuristic racing circuits.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 6,
+    "name": "Crystal Quest",
+    "genre": "Puzzle",
+    "description": "Collect magical crystals by completing increasingly difficult puzzles.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 7,
+    "name": "Arena Legends",
+    "genre": "Action",
+    "description": "Fight in competitive arenas and climb the champion rankings.",
+    "featured": true,
+    "trending": true
+  },
+  {
+    "id": 8,
+    "name": "Empire Builder",
+    "genre": "Strategy",
+    "description": "Expand settlements, manage resources, and lead a thriving kingdom.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 9,
+    "name": "Nitro Rush",
+    "genre": "Racing",
+    "description": "Compete in fast paced races with boost powered vehicles.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 10,
+    "name": "Mind Maze",
+    "genre": "Puzzle",
+    "description": "Navigate intricate mazes filled with traps and hidden paths.",
+    "featured": false,
+    "trending": true
+  },
+  {
+    "id": 11,
+    "name": "Cyber Assault",
+    "genre": "Action",
+    "description": "Defend a futuristic city from robotic invaders.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 12,
+    "name": "Frontier Command",
+    "genre": "Strategy",
+    "description": "Lead expeditions across uncharted lands and secure valuable resources.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 13,
+    "name": "Velocity X",
+    "genre": "Racing",
+    "description": "Experience extreme speed across neon illuminated tracks.",
+    "featured": true,
+    "trending": false
+  },
+  {
+    "id": 14,
+    "name": "Rune Solver",
+    "genre": "Puzzle",
+    "description": "Decode magical symbols to reveal hidden secrets.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 15,
+    "name": "Blade Frontier",
+    "genre": "Action",
+    "description": "Explore dangerous territories while battling powerful enemies.",
+    "featured": false,
+    "trending": true
+  },
+  {
+    "id": 16,
+    "name": "Road Rivals",
+    "genre": "Racing",
+    "description": "Challenge opponents across dynamic highway environments.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 17,
+    "name": "Mystic Blocks",
+    "genre": "Puzzle",
+    "description": "Arrange enchanted blocks to solve magical puzzles.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 18,
+    "name": "Combat Core",
+    "genre": "Action",
+    "description": "Engage in futuristic combat missions across hostile zones.",
+    "featured": false,
+    "trending": true
+  },
+  {
+    "id": 19,
+    "name": "War Council",
+    "genre": "Strategy",
+    "description": "Coordinate military campaigns across contested regions.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 20,
+    "name": "Drift Kings",
+    "genre": "Racing",
+    "description": "Master precision drifting challenges to dominate tournaments.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 21,
+    "name": "Logic Tower",
+    "genre": "Puzzle",
+    "description": "Climb increasingly complex puzzle floors to reach the summit.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 22,
+    "name": "Steel Hunters",
+    "genre": "Action",
+    "description": "Track dangerous machines across post industrial landscapes.",
+    "featured": false,
+    "trending": true
+  },
+  {
+    "id": 23,
+    "name": "Realm Architect",
+    "genre": "Strategy",
+    "description": "Design cities and manage growing populations.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 24,
+    "name": "Flash Circuit",
+    "genre": "Racing",
+    "description": "Compete on compact tracks designed for speed specialists.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 25,
+    "name": "Glyph Match",
+    "genre": "Puzzle",
+    "description": "Match ancient symbols to unlock forgotten relics.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 26,
+    "name": "Night Ops",
+    "genre": "Action",
+    "description": "Complete covert missions under the cover of darkness.",
+    "featured": false,
+    "trending": true
+  },
+  {
+    "id": 27,
+    "name": "Crown Dominion",
+    "genre": "Strategy",
+    "description": "Expand a medieval empire through diplomacy and conquest.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 28,
+    "name": "Hyper Lane",
+    "genre": "Racing",
+    "description": "Navigate high speed routes filled with obstacles and shortcuts.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 29,
+    "name": "Puzzle Peak",
+    "genre": "Puzzle",
+    "description": "Solve environmental challenges across mountain landscapes.",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": 30,
+    "name": "Titan Clash",
+    "genre": "Action",
+    "description": "Face colossal enemies in large scale battle arenas.",
+    "featured": true,
+    "trending": true
+  }
+]
